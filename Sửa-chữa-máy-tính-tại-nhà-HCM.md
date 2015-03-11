@@ -2,7 +2,7 @@ image::http://saigoncomputer.vn/uploads/image/suamaytinhtainha-hcm.jpg[s]
  
 Khi đời sống con người được nâng cao lên thì dịch vụ phục vụ cũng phát triển theo, bạn sẽ không còn phải bận tâm đến việc phải đem PC hay Laptop tới những Trung Tâm sửa chữa. Chúng tôi sẽ có những kỹ thuật viên với trình độ Đại Học, Cao Đẳng... đã công tác nhiều năm trong lĩnh vực sửa chữa máy tính, bảo trì hệ thống mạng máy tính, sửa chữa laptop ...
 Khi máy bạn gặp sự cố hãy gọi cho chúng tôi theo Hotline: 098.234.2030 gặp Khánh hoặc 0908.809.527 gặp Huynh. Sau nửa tiếng - 1h chúng tôi sẽ có mặt để khắc phục cho bạn. 
-Với dịch vụ saigoncomputer.vn/dich-vu/sua-chua-may-tinh-tai-nha-16.html[sửa máy tính tại nhà] TP.HCM chúng tôi sẽ luôn đem lại sự hài lòng nhất tới cho bạn, dịch vụ saigoncomputer.vn/dich-vu/sua-chua-may-tinh-tai-nha-16.html[sửa chữa máy tính tại nhà] luôn đồng hành cùng bạn từ (8h tới 17h trong ngày).
+Với dịch vụ [sửa máy tính tại nhà](saigoncomputer.vn/dich-vu/sua-chua-may-tinh-tai-nha-16.html)[sửa máy tính tại nhà] TP.HCM chúng tôi sẽ luôn đem lại sự hài lòng nhất tới cho bạn, dịch vụ saigoncomputer.vn/dich-vu/sua-chua-may-tinh-tai-nha-16.html[sửa chữa máy tính tại nhà] luôn đồng hành cùng bạn từ (8h tới 17h trong ngày).
  
   
 saigoncomputer.vn/dich-vu/sua-chua-may-tinh-tai-nha-16.html[sửa máy]
